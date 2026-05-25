@@ -1,0 +1,100 @@
+/* Premium Game Styling - Nose Number Connect */
+
+:root {
+  --color-bg-top: #1c2038;
+  --color-bg-bottom: #0c0e1c;
+  --color-glow: rgba(70, 140, 240, 0.4);
+  --color-glow-hover: rgba(255, 180, 60, 0.5);
+  --font-family: 'Outfit', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--color-bg-bottom);
+  font-family: var(--font-family);
+  color: #f5f5fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Beautiful Animated Background for Premium Impression */
+body {
+  background: radial-gradient(circle at 20% 30%, #222a4b 0%, var(--color-bg-bottom) 50%),
+              radial-gradient(circle at 80% 80%, #15182c 0%, #06070e 100%);
+  background-size: 200% 200%;
+  animation: bgPulse 20s ease infinite;
+}
+
+@keyframes bgPulse {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+#app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  padding: 0;
+}
+
+#game-wrapper {
+  position: relative;
+  width: 100vw;
+  height: 56.25vw;
+  max-width: 177.78vh;
+  max-height: 100vh;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7),
+              0 0 0 1px rgba(255, 255, 255, 0.08),
+              0 0 40px var(--color-glow);
+  background-color: #141828;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: box-shadow 0.5s ease;
+}
+
+/* When in active level select or countdown, add slight neon edge glow transition */
+#game-wrapper.active-nose {
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7),
+              0 0 0 1px rgba(255, 255, 255, 0.12),
+              0 0 50px var(--color-glow-hover);
+}
+
+#game-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: -webkit-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Responsive adjustments */
+@media (max-aspect-ratio: 16/9) {
+  #game-wrapper {
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media (min-aspect-ratio: 16/9) {
+  #game-wrapper {
+    height: 100%;
+    width: auto;
+  }
+}

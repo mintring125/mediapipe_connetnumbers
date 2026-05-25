@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>코로 잇는 수의 순서 - Nose Number Connect</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="웹캠을 사용하여 코와 손의 움직임으로 세 자리 수의 순서를 학습할 수 있는 교육용 게임입니다.">
+  <meta name="keywords" content="수의순서, 코추적, 미디어파이프, 교육게임, 초등수학">
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Premium Fonts (Outfit and Inter from Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Noto+Sans+KR:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="app-container">
+    <div id="game-wrapper">
+      <canvas id="game-canvas" width="1280" height="720"></canvas>
+      
+      <!-- Video Element for Camera Feed (Hidden from view, used for tracking) -->
+      <video id="webcam" playsinline style="display: none;"></video>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
